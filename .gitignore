@@ -1,0 +1,13 @@
+/build/
+/dist/
+/github-upload/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.AppImage
+*.deb
+*.rpm
+*.pkg.tar.*
